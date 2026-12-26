@@ -1,0 +1,16 @@
+back = m
+start = enter
+a = space
+b = space
+x = space
+y = down
+l1 = left
+r1 = right
+up = up
+left_analog_up = up
+down = down
+left_analog_down = down
+left = left
+left_analog_left = left
+right = right
+left_analog_right = right

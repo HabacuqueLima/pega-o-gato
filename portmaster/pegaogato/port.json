@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "pegaogato.zip",
+  "items": ["Pega o Gato.sh", "pegaogato"],
+  "items_opt": [],
+  "attr": {
+    "title": "Pega o Gato!",
+    "desc": "Um cachorro corre atrás de um gato pelos barcos de uma marina.",
+    "inst": "Pronto para jogar.",
+    "genres": ["arcade", "platformer"],
+    "porter": ["Claude"],
+    "rtr": true,
+    "runtime": null,
+    "arch": ["aarch64"]
+  }
+}

@@ -1,0 +1,17 @@
+PEGA O GATO! - Corrida na Marina (port para PortMaster / Knulli)
+
+INSTALAÇÃO
+1. O PortMaster precisa estar instalado no Knulli.
+2. Descompacte este zip dentro de /userdata/roms/ports/
+   (no compartilhamento de rede do aparelho: share > roms > ports).
+   Devem ficar lá:  "Pega o Gato.sh"  e a pasta  "pegaogato"
+3. No aparelho: menu do Knulli > atualizar lista de jogos (ou reinicie).
+4. Abra Ports > Pega o Gato.
+
+CONTROLES
+Direcional / analógico: trocar de barco, pular (cima), abaixar (baixo)
+A, B ou X: pular / confirmar       Y: abaixar
+L1 / R1: trocar de barco           SELECT: liga/desliga o som
+SELECT + START: sair
+
+Se não abrir, veja o arquivo pegaogato/log.txt
